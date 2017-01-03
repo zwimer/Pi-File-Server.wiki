@@ -2,14 +2,17 @@
 
 ## Improvements
 
-- Order jobs
-- Fork child, have it wait for child, then remove all
+- Implement FCFS for who gets to read and write files
+- Fork each child like with the parent on clean-up duty in case the child dies
+	- Just like how the master process does
 - Read currently assumes the file exists when it is called and assumes user in user list
 - getWriteAccess throw error if already have
 - Do something about multiple simultanious access' to the same file by the same user
 	- Either restrict it, or allow it
 	- Currently access is on / off
 		- Meaning if two different threads get access, then one gives it up, it gives it up for both
+- Remove job of preventing deadlock from the commands class and users class
+	- Can be done by enforcing: If multiple files must be opened, they must be done in alphabetical order
 
 ## Client
 
