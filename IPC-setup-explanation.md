@@ -20,7 +20,7 @@
 	- Other users each on their own line
 	- This file maps an index (line number) to a username.
 - File names restrictions
-	- MaxLength (TBD, need to find out max length of named shared mem)
+	- MaxLength (TBD, will be determined by boost's named_mutex name length restrictions)
 	- Anything disallowed by unix
 	- Can't contain a 0 character
 	- Can't contain newline
@@ -45,4 +45,4 @@
 2. Inter-proc mutex
 	- Synchronize set above
 3. Inter-proc mutex for 
-	- Locked to aquires (write) access
+	- Locked to acquire (write) access
