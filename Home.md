@@ -1,10 +1,10 @@
 # Welcome to the Pi-File-Server wiki!
 
-## --- UNDER CONSTRUCTION ---
-
+This is a little file server meant for running on an internal network on a raspberry pi, built in an extensible way.
 
 ## Disclaimer
 
+This server has *not* been put through rigorous security tests. It may be vulnerable to hackers. I wrote this to be a small server on my internal network.
 
 ## Requirements
 
