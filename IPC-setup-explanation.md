@@ -19,7 +19,7 @@
 	- Line 1 = name of master process
 	- Other users each on their own line
 	- This file maps an index (line number) to a username.
-- File names restrictions
+- File name restrictions
 	- MaxLength (TBD, will be determined by boost's named_mutex name length restrictions)
 	- Anything disallowed by unix
 	- Can't contain a 0 character
